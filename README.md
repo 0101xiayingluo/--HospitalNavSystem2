@@ -1,0 +1,2 @@
+# HospitalNavigationSystem
+基于FastAPI的智能医院导航系统
